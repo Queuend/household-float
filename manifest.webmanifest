@@ -1,6 +1,6 @@
 {
   "name": "Household Float",
-  "short_name": "Float",
+  "short_name": "Household Float",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -17,5 +17,9 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "id": "/household-float/",
+  "description": "Record spending and receipts against a shared household float.",
+  "lang": "en-GB",
+  "prefer_related_applications": false
 }
